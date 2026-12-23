@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+section {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  border: solid red;
+  height: 100vh;
+  overflow: scroll;
+  scrollbar-width: none;
+}
+
+article {
+  border: solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+video {
+  width: 100%;
+}

@@ -1,0 +1,26 @@
+Component Life Cycle Methods.
+
+    1. Mounting: In the mounting stage we are creating the components.
+        1. Constructor: This is the best place to declare the state and bind the functions.
+                        It will load only once.
+
+        2. getDerivedStateFromProps: In this methods we are updating the props data to state.
+            It will execute after the constructor and before the render method.
+
+        3. render: This is the method where the updates are displaying.
+
+        4. componentDidMount: This method will execute only once after the render method. This is the best place for api calls, timing functions, etc... 
+
+
+    2. Updating Phase
+
+        1. getDerivedStateFromProps
+        2. shouldComponentUpdate: By using this method we can decide the UI will update or not. default it will update the UI. 
+        THis method will execute before render method
+        3. render
+        4. componentDidUpdate: When any changes happen then it will trigger . After the render method it will execute.
+
+
+    3. Unmounting
+
+        componentWillUmount(): it is used to give the alert message before detach the component.
